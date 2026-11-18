@@ -165,11 +165,11 @@ class OrderContextES(ParentContext):
     
         self.sku_lists = {
             'price_classes': {
-                0: [83836, 69737, 74830, 78663, 29276], # Under 70 EU
+                0: [83836, 69737, 74830, 79574, 29276], # Under 70 EU
 
-                1: [84558, 70818, 79054, 78666, 72098], # 70-120 EU
+                1: [84558, 70818, 69174, 78666, 72098], # 70-120 EU
 
-                2: [72481, 69184, 67698, 72100, 83839] # 120+ EU - TBD for cash
+                2: [72481, 69184, 67699, 73900, 83839] # 120+ EU - TBD for cash
 
 
             }
@@ -950,7 +950,7 @@ def verify_order_fee(order):
             return False, actual_fee
         
         if actual_fee == expected_display:
-            print(f"✓ Fee verified: {actual_fee} {order.currency}")
+            print(f"✓ Fee verified: {actual_fee}")
             return True, actual_fee
         else:
             print(f"✗ Fee mismatch: Expected '{expected_display}', got '{actual_fee}'")

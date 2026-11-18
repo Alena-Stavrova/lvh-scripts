@@ -28,6 +28,7 @@ script_modules = {
     }
 
 full_script_list = ['BG', 'CZ', 'DE', 'ES', 'EU', 'HU', 'IT', 'PL', 'TR', 'US', 'RU']
+tier_3_script_list = ['DE', 'ES', 'IT', 'TR', 'US']
 
 # ['BG', 'CZ', 'DE', 'ES', 'EU', 'HU', 'IT', 'PL', 'TR', 'US']
 # ['HU', 'BG']
@@ -40,9 +41,12 @@ def list_substraction(list_1, list_2):
 print("Type countries space-separated, like 'ES EU PL'")
 print("Or type '11' to run ALL scripts")
 print("Or type '11-HU DE' to exclude 1+ script (HU DE) and run all the others")
+print("Or type 'T' to run all LVH Tier 3 scripts (DE, ES, IT, TR, US)")
 scripts_string = input("Enter your choice: ")
 
-if scripts_string == "11":
+if scripts_string == "T" or scripts_string == "t":
+    scripts_to_run = tier_3_script_list
+elif scripts_string == "11":
     scripts_to_run = full_script_list
 elif "11-" in scripts_string:
     # Remove 11 and minus sign

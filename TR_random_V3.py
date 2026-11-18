@@ -160,9 +160,9 @@ class OrderContextTR(ParentContext):
 
         self.sku_lists = {
             'price_classes': {
-                0: [74068, 74063, 29279, 60973, 77873, 70730], # Under 1,250 TL - NOT A LOT of these
+                0: [74063, 29279, 60973, 77873, 70730], # Under 1,250 TL - NOT A LOT of these
         
-                1: [81933, 69067, 72853, 70446, 72110]  # 1,250+ TL
+                1: [81933, 81192, 72853, 70441, 72110]  # 1,250+ TL
             }
         }
      
